@@ -234,11 +234,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794404987,
-        "narHash": "sha256-7JvL+jFjM4TGg3aw2cmPsl1MEquMVW5Te6JvbWtQoxg=",
+        "lastModified": 1796888720,
+        "narHash": "sha256-vNCyGIWBpvVtmMc/7WnueUP49Qgcxhbc+m6b+nuIR+4=",
         "owner": "inet4",
         "repo": "copai-shell",
-        "rev": "8bdee8c4c68e5f59c0af69276e7319dff7a9fae0",
+        "rev": "5470e7629721b282b71c918dee92b95edde93596",
         "type": "github"
       },
       "original": {
