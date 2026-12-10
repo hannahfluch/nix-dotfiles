@@ -94,6 +94,7 @@
       "video"
       "wireshark"
       "networkmanager"
+      "docker" # goofy docker for ecsc ;(
     ]; # Enable ‘sudo’ for the user.
     packages = [ ];
   };

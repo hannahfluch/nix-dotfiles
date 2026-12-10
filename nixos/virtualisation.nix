@@ -11,17 +11,19 @@
     {
       vmVariant = options;
       vmVariantWithDisko = options;
-      # rootless docker
-      docker.rootless = {
-        enable = true;
-        setSocketVariable = true; # <--- interferes with podman python client `from_env`
-        # fix broken dns
-        daemon.settings = {
-          dns = [
-            "1.1.1.1"
-            "8.8.8.8"
-          ];
-        };
-      };
+      docker.enable = true;
+      # gotta use rootful for ecsc ;(
+      # # rootless docker
+      # docker.rootless = {
+      #   enable = true;
+      #   setSocketVariable = true; # <--- interferes with podman python client `from_env`
+      #   # fix broken dns
+      #   daemon.settings = {
+      #     dns = [
+      #       "1.1.1.1"
+      #       "8.8.8.8"
+      #     ];
+      #   };
+      # };
     };
 }
