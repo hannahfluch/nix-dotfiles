@@ -106,6 +106,8 @@
     git
     wget
     wireshark
+    nautilus # for xdg gnome
+
   ];
 
   # Display Manager
@@ -137,9 +139,14 @@
   };
   niri-flake.cache.enable = false;
 
-  xdg.portal.extraPortals = lib.mkForce [
-    pkgs.xdg-desktop-portal-gnome
-  ];
+  xdg.portal = {
+    config.common.default = "gnome";
+
+    extraPortals = lib.mkForce [
+      pkgs.xdg-desktop-portal-gtk
+      pkgs.xdg-desktop-portal-gnome
+    ];
+  };
 
   # Install wireshark + adds wireshark group
   programs.wireshark = {
