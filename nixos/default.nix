@@ -60,6 +60,9 @@
   # Enable upower
   services.upower.enable = true;
 
+  # OpenCL compute support for the Intel GPU (including hashcat).
+  hardware.graphics.extraPackages = [ pkgs.intel-compute-runtime ];
+
   # Enable sound.
   services.pipewire = {
     enable = true;
