@@ -35,9 +35,9 @@
         path = "/home/hannah/nixcfg";
       in
       {
-        nrs = "sudo nixos-rebuild switch --flake ${path}";
-        nrb = "sudo nixos-rebuild boot --flake ${path}";
-        nrt = "sudo nixos-rebuild test --flake ${path}";
+        nrs = "nixos-rebuild switch --flake ${path} --sudo";
+        nrb = "nixos-rebuild boot --flake ${path} --sudo";
+        nrt = "nixos-rebuild test --flake ${path} --sudo";
         nd = "nix develop -c zsh";
 
         ls = "ls --color=auto";
