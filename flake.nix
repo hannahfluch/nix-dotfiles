@@ -2,8 +2,8 @@
   description = "A simple NixOS flake";
 
   inputs = {
-    # NixOS official package source, using the nixos-25.11 branch here
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    # NixOS official package source, using the nixos-26.11 branch here
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     systems.url = "github:nix-systems/x86_64-linux";
 
     disko = {
@@ -17,7 +17,7 @@
       inputs.home-manager.follows = "home-manager";
     };
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     fenix = {
@@ -27,8 +27,6 @@
     agenix = {
       url = "github:ryantm/agenix";
       inputs.nixpkgs.follows = "nixpkgs";
-      inputs.home-manager.follows = "home-manager";
-      inputs.systems.follows = "systems";
     };
     exchequer.url = "git+ssh://git@github.com/hannahfluch/exchequer?ref=main";
     firefox-extensions = {
@@ -46,7 +44,7 @@
       inputs.firefox-extensions.follows = "firefox-extensions";
     };
     stylix = {
-      url = "github:nix-community/stylix/release-26.05";
+      url = "github:nix-community/stylix/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.systems.follows = "systems";
     };
@@ -72,6 +70,7 @@
     pwndbg = {
       url = "github:pwndbg/pwndbg";
       inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs-x86_64-darwin.follows = "";
     };
     gef = {
       url = "github:bata24/gef";
@@ -155,21 +154,25 @@
         config.allowUnfreePredicate =
           pkg:
           builtins.elem (pkgs.lib.getName pkg) [
-            "datagrip"
-            "idea"
+            "intellij-idea"
             "geogebra"
             "obsidian"
             "ciscoPacketTracer8"
             "binaryninja-personal"
             "volatility3"
             "burpsuite"
-            "ida-pro"
+
+            # requireFile:
+            "ida-pro_95_x64linux.run"
+            "CiscoPacketTracer822_amd64_signed.deb"
+            "binaryninja_linux_stable_personal.zip"
           ];
       };
 
       overlays = [
         fenix.overlays.default
         binary-ninja.overlays.default
+        ida.overlays.default
       ];
       extra = {
         agenix = agenix.packages.${system}.default;
@@ -177,7 +180,6 @@
         ccnace = ccnace.packages.${system}.default;
         copai = copai.packages.${system}.default;
         pwndbg = pwndbg.packages.${system}.default;
-        ida-pro = ida.packages.${system}.default;
         nix-alien = nix-alien.packages.${system}.nix-alien;
         honklet = honklet.packages.${system}.default;
         catlock = catlock.packages.${system}.default;

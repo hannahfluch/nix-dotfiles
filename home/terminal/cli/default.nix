@@ -50,7 +50,7 @@
       gobuster
       one_gadget
       patchelf
-      dsniff
+      # dsniff upstream verison: 2.4b1 -> CVE-2026-134753
       musl.dev
       wireguard-tools
     ]

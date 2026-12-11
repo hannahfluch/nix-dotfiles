@@ -36,8 +36,10 @@
       in
       {
         nrs = "sudo nixos-rebuild switch --flake ${path}";
+        nrb = "sudo nixos-rebuild boot --flake ${path}";
         nrt = "sudo nixos-rebuild test --flake ${path}";
         nd = "nix develop -c zsh";
+
         ls = "ls --color=auto";
         reload = "source ~/.zshrc; rehash";
         erm = "${lib.getExe pkgs.erdtree} --level=1 --sort=size -H --hidden --no-ignore";

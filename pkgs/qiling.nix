@@ -2,6 +2,7 @@
   lib,
   buildPythonPackage,
   fetchFromGitHub,
+  fetchpatch,
   poetry-core,
   pythonRelaxDepsHook,
   capstone,
@@ -10,7 +11,6 @@
   multiprocess,
   pefile,
   pyelftools,
-  python-fx,
   python-registry,
   pyyaml,
   questionary,
@@ -30,6 +30,14 @@ buildPythonPackage {
   };
 
   build-system = [ poetry-core ];
+  # Backport optional interactive reports: python-fx does not support Python 3.14.
+  patches = [
+    (fetchpatch {
+      url = "https://github.com/qilingframework/qiling/commit/449be1849e25159e9eea122efa9d831ae459a32e.patch";
+      includes = [ "pyproject.toml" "qltui.py" "tests/test_qltool.py" ];
+      hash = "sha256-FZ8YbBcBhpFXByz2tgWwOTp6l2Z9i7JQ97EcMb+hUpM=";
+    })
+  ];
   nativeBuildInputs = [ pythonRelaxDepsHook ];
   # Upstream pins 2.1.3; use Nixpkgs' 2.1.4 bindings and native library together.
   pythonRelaxDeps = [ "unicorn" ];
@@ -40,7 +48,6 @@ buildPythonPackage {
     multiprocess
     pefile
     pyelftools
-    python-fx
     python-registry
     pyyaml
     questionary
@@ -50,7 +57,11 @@ buildPythonPackage {
 
   # The upstream suite needs separately distributed guest rootfs assets.
   doCheck = false;
-  pythonImportsCheck = [ "qiling" "qiling.cli" ];
+  pythonImportsCheck = [
+    "qiling"
+    "qiling.cli"
+    "qltui"
+  ];
 
   meta = {
     description = "Advanced binary emulation framework";

@@ -11,7 +11,7 @@
   ];
 
   # Wallpaper colors belong to Noctalia; app themes remain managed by Stylix.
-  stylix.targets.noctalia-shell.enable = false;
+  stylix.targets.noctalia.enable = false;
 
   # persist notification & clipboard history
   persist.data.contents = [

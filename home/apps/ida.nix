@@ -1,4 +1,4 @@
-{ extra, ... }:
+{ pkgs, ... }:
 {
-  home.packages = [ extra.ida-pro ];
+  home.packages = [ pkgs.ida-pro ];
 }

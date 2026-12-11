@@ -1,8 +1,7 @@
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
-    jetbrains.datagrip
-    jetbrains.idea
+    intellij-idea
   ];
 
   atlas.jetbrains.enable = true;
