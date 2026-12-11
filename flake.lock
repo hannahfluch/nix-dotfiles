@@ -263,11 +263,11 @@
     },
     "exchequer": {
       "locked": {
-        "lastModified": 1794661898,
-        "narHash": "sha256-NGj6t0HsKGztPgIdcHLkCmXRjr3t0XsjMS3vM1LSKLA=",
+        "lastModified": 1797026612,
+        "narHash": "sha256-VfLFe7QF+7JK3gqfL88M5/cgdlUZGZGU8+YmQjMB1BQ=",
         "ref": "main",
-        "rev": "b488085b54cfbaf93283896f4a0a876d5d27017c",
-        "revCount": 7,
+        "rev": "4ed849cd9235f42b28d60f18e0604e55a4e56489",
+        "revCount": 8,
         "type": "git",
         "url": "ssh://git@github.com/hannahfluch/exchequer"
       },
@@ -307,11 +307,11 @@
       },
       "locked": {
         "dir": "pkgs/firefox-addons",
-        "lastModified": 1796875381,
-        "narHash": "sha256-w1g/M0gUSm2nHX/qw7r1YpD3B1zLLyMPtPOgoaQ4b24=",
+        "lastModified": 1796961785,
+        "narHash": "sha256-d7aquyojEJFEDX1B0PjwbhZlKmJeKLWUIorGU0WNCR0=",
         "owner": "rycee",
         "repo": "nur-expressions",
-        "rev": "f028aeaeaf6772febd56bd94579021c5f05aff85",
+        "rev": "af09d3713783c244a094baf73a998729b3f03af4",
         "type": "gitlab"
       },
       "original": {
@@ -412,11 +412,11 @@
     "gef": {
       "flake": false,
       "locked": {
-        "lastModified": 1796863625,
-        "narHash": "sha256-wCLiRhO2QFmLZH1ct61kC+favYT/Fhva+4f3iU3uWy4=",
+        "lastModified": 1797006920,
+        "narHash": "sha256-JP3B4yQChhQGdlJBf7L2eptwBwvEj7pWVNnAlbXjFjs=",
         "owner": "bata24",
         "repo": "gef",
-        "rev": "4a76744b6abf89f4023e561ab3fe1e402af716dc",
+        "rev": "a9303079cdba1aa4e4c8c41546c1254e4cc3d878",
         "type": "github"
       },
       "original": {

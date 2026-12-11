@@ -64,7 +64,7 @@ in
     stateVersion = "26.11";
   };
 
-  age.identityPaths = [ "${homeDirectory}/nixcfg/keys/id_ed25519" ];
+  age.identityPaths = [ "${homeDirectory}/nixcfg/keys/pq.txt" ];
 
   persist.data.contents = [
     # user data

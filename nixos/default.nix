@@ -81,7 +81,7 @@
 
   # age secrets
   # agenix runs BEFORE impermanence
-  age.identityPaths = [ "/persistent/data/home/hannah/nixcfg/keys/id_ed25519" ];
+  age.identityPaths = [ "/persistent/data/home/hannah/nixcfg/keys/pq.txt" ];
 
   # user accounts
   users.mutableUsers = false;
