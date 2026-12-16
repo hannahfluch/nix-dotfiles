@@ -475,11 +475,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1776774790,
-        "narHash": "sha256-E5jjr5HpEw5/+OzQOhmrNBeC6bakSqxstII/IV22vcc=",
+        "lastModified": 1797343318,
+        "narHash": "sha256-Fv5ArLj5tEqLt5UjIxo4KzDUGNhOxun0u4IlNotsClM=",
         "owner": "hannahfluch",
         "repo": "honklet",
-        "rev": "510833009f8d610c41473f4ad976a643a386f5d5",
+        "rev": "26caf1c0f81955856a8376e33f29dc9b17b37cbb",
         "type": "github"
       },
       "original": {
