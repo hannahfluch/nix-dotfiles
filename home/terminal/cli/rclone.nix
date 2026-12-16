@@ -9,8 +9,10 @@
           drive_id = "b!fQ0pC47ZVkml_cdgqHmZomOTLxLSEGFKtwqB22NWVx0YL_R5F8AOSInnCITBk9zt";
           drive_type = "business";
         };
+        # rclone refreshes the token automatically so we keep it in a writeable location
+        # fixme: make this cleaner
         secrets = {
-          token = config.age.secrets.onedrive_school.path;
+          token = "${config.home.homeDirectory}/nixcfg/keys/rclone/onedrive-school.auth";
         };
         mounts."Documents" = {
           enable = true;
